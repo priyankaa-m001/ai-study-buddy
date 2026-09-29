@@ -43,6 +43,7 @@ setx GROQ_API_KEY "your-api-key-here"        # Windows
 # 4. Run the app
 streamlit run app.py
 ```
+live link [https://ai-study-buddy-cbef2zwkckj5hhwt9lpgxf.streamlit.app/]
 
 ## Security Note
 The API key is read from an environment variable and is never
